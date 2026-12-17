@@ -21,15 +21,15 @@ const EXPO_PUBLIC_APP_ENV = (process.env.EXPO_PUBLIC_APP_ENV
   ?? 'development') as z.infer<typeof envSchema>['EXPO_PUBLIC_APP_ENV'];
 
 const BUNDLE_IDS = {
-  development: 'com.noema.development',
-  preview: 'com.noema.preview',
-  production: 'com.noema',
+  development: 'com.cognivium.noema.development',
+  preview: 'com.cognivium.noema.preview',
+  production: 'com.cognivium.noema',
 } as const;
 
 const PACKAGES = {
-  development: 'com.noema.development',
-  preview: 'com.noema.preview',
-  production: 'com.noema',
+  development: 'com.cognivium.noema.development',
+  preview: 'com.cognivium.noema.preview',
+  production: 'com.cognivium.noema',
 } as const;
 
 const SCHEMES = {
